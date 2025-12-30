@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="12" failed="2" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-01T10:50:00 IST" name="Suite" finished-at="2025-11-01T10:50:01 IST" duration-ms="1154">
+    <groups>
+    </groups>
+    <test started-at="2025-11-01T10:50:00 IST" name="TestOne" finished-at="2025-11-01T10:50:01 IST" duration-ms="1154">
+      <class name="parallelExecution.Login">
+        <test-method signature="LoginWithValidCredentials()[pri:1, instance:parallelExecution.Login@661972b0]" started-at="2025-11-01T10:50:00 IST" name="LoginWithValidCredentials" finished-at="2025-11-01T10:50:00 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginWithValidCredentials -->
+        <test-method signature="LoginWithValidEmailAndInvalidPassword()[pri:2, instance:parallelExecution.Login@661972b0]" started-at="2025-11-01T10:50:00 IST" name="LoginWithValidEmailAndInvalidPassword" finished-at="2025-11-01T10:50:00 IST" duration-ms="31" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at parallelExecution.Login.LoginWithValidEmailAndInvalidPassword(Login.java:21)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginWithValidEmailAndInvalidPassword -->
+        <test-method signature="LoginWithinValidEmailAndvalidPassword()[pri:3, instance:parallelExecution.Login@661972b0]" started-at="2025-11-01T10:50:00 IST" name="LoginWithinValidEmailAndvalidPassword" finished-at="2025-11-01T10:50:01 IST" duration-ms="1020" status="FAIL">
+          <exception class="org.testng.internal.thread.ThreadTimeoutException">
+            <message>
+              <![CDATA[Method parallelExecution.Login.LoginWithinValidEmailAndvalidPassword() didn't finish within the time-out 1000]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.internal.thread.ThreadTimeoutException: Method parallelExecution.Login.LoginWithinValidEmailAndvalidPassword() didn't finish within the time-out 1000
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:368)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:308)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:696)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.internal.thread.ThreadTimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginWithinValidEmailAndvalidPassword -->
+        <test-method signature="LoginWithoutCredentials()[pri:5, instance:parallelExecution.Login@661972b0]" started-at="2025-11-01T10:50:00 IST" name="LoginWithoutCredentials" finished-at="2025-11-01T10:50:00 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginWithoutCredentials -->
+        <test-method signature="LoginWithinValidCredentials()[pri:4, instance:parallelExecution.Login@661972b0]" started-at="2025-11-01T10:50:00 IST" name="LoginWithinValidCredentials" finished-at="2025-11-01T10:50:00 IST" depends-on-methods="parallelExecution.Login.LoginWithValidEmailAndInvalidPassword" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method parallelExecution.Login.LoginWithinValidCredentials() on instance parallelExecution.Login@661972b0 depends on not successfully finished methods 
+[parallelExecution.Login.LoginWithValidEmailAndInvalidPassword() on instance parallelExecution.Login@661972b0]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method parallelExecution.Login.LoginWithinValidCredentials() on instance parallelExecution.Login@661972b0 depends on not successfully finished methods 
+[parallelExecution.Login.LoginWithValidEmailAndInvalidPassword() on instance parallelExecution.Login@661972b0]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginWithinValidCredentials -->
+      </class> <!-- parallelExecution.Login -->
+      <class name="parallelExecution.Search2">
+        <test-method signature="SearchAValidProduct2()[pri:1, instance:parallelExecution.Search2@323b36e0]" started-at="2025-11-01T10:50:00 IST" name="SearchAValidProduct2" finished-at="2025-11-01T10:50:00 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchAValidProduct2 -->
+        <test-method signature="SearchAnInValidProduct2()[pri:2, instance:parallelExecution.Search2@323b36e0]" started-at="2025-11-01T10:50:00 IST" name="SearchAnInValidProduct2" finished-at="2025-11-01T10:50:00 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchAnInValidProduct2 -->
+        <test-method signature="SearchNoProduct2()[pri:3, instance:parallelExecution.Search2@323b36e0]" started-at="2025-11-01T10:50:00 IST" name="SearchNoProduct2" finished-at="2025-11-01T10:50:00 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchNoProduct2 -->
+      </class> <!-- parallelExecution.Search2 -->
+      <class name="parallelExecution.Register">
+        <test-method signature="registerWithOnlyMandatoryFields()[pri:1, instance:parallelExecution.Register@71809907]" started-at="2025-11-01T10:50:00 IST" name="registerWithOnlyMandatoryFields" finished-at="2025-11-01T10:50:00 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerWithOnlyMandatoryFields -->
+        <test-method signature="registerWithAllFields()[pri:2, instance:parallelExecution.Register@71809907]" started-at="2025-11-01T10:50:00 IST" name="registerWithAllFields" finished-at="2025-11-01T10:50:00 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerWithAllFields -->
+        <test-method signature="registerWithOutProvidingAnyFields()[pri:3, instance:parallelExecution.Register@71809907]" started-at="2025-11-01T10:50:00 IST" name="registerWithOutProvidingAnyFields" finished-at="2025-11-01T10:50:00 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerWithOutProvidingAnyFields -->
+        <test-method signature="registerADuplicateAccount()[pri:4, instance:parallelExecution.Register@71809907]" started-at="2025-11-01T10:50:00 IST" name="registerADuplicateAccount" finished-at="2025-11-01T10:50:00 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerADuplicateAccount -->
+      </class> <!-- parallelExecution.Register -->
+      <class name="parallelExecution.Search">
+        <test-method signature="SearchAValidProduct()[pri:1, instance:parallelExecution.Search@5af3afd9]" started-at="2025-11-01T10:50:00 IST" name="SearchAValidProduct" finished-at="2025-11-01T10:50:00 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchAValidProduct -->
+        <test-method signature="SearchAnInValidProduct()[pri:2, instance:parallelExecution.Search@5af3afd9]" started-at="2025-11-01T10:50:00 IST" name="SearchAnInValidProduct" finished-at="2025-11-01T10:50:00 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchAnInValidProduct -->
+        <test-method signature="SearchNoProduct()[pri:3, instance:parallelExecution.Search@5af3afd9]" started-at="2025-11-01T10:50:00 IST" name="SearchNoProduct" finished-at="2025-11-01T10:50:00 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchNoProduct -->
+      </class> <!-- parallelExecution.Search -->
+    </test> <!-- TestOne -->
+  </suite> <!-- Suite -->
+</testng-results>
